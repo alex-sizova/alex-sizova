@@ -1,2 +1,3 @@
-- 👋 Hi, I’m @alex-sizova
-- 👀 I’m interested in Javascript
+## Hi, I’m Alex 👋
+
+I’m a frontend developer who builds interfaces with JavaScript, TypeScript, and React.
